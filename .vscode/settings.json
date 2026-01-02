@@ -1,0 +1,13 @@
+{
+  "editor.formatOnSave": true,
+  "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "files.insertFinalNewline": true,
+  "files.trimTrailingWhitespace": true,
+  "editor.renderFinalNewline": "dimmed",
+  "rust-analyzer.check.command": "clippy",
+  "rust-analyzer.cargo.target": "i686-unknown-linux-gnu",
+  "rust-analyzer.runnables.extraArgs": ["--target", "i686-unknown-linux-gnu"],
+  "[rust]": {
+    "editor.defaultFormatter": "rust-lang.rust-analyzer"
+  }
+}

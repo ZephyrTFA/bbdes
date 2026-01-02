@@ -1,0 +1,3 @@
+byondcore is not loaded into the process as expected: DlSym {
+    desc: "DreamDaemon: undefined symbol: ByondValue_DecTempRef",
+}

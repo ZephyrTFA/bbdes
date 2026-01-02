@@ -1,0 +1,21 @@
+[package]
+name = "byond-browser-data-egress-server"
+version = "0.1.0"
+edition = "2024"
+
+[lib]
+crate-type = ["cdylib"]
+
+[[bin]]
+name = "byond-browser-data-egress-server"
+path = "src/lib.rs"
+
+[dependencies]
+openssl-sys = { version = "*", features = ["vendored"] }
+eyre = "0.6.12"
+serde = "1.0.228"
+serde_json = "1.0.148"
+tungstenite = "0.28.0"
+libloading = "0.9.0"
+byondapi = "0.5.14"
+rand = "0.9.2"
