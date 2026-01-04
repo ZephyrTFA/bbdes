@@ -1,0 +1,22 @@
+[2026-01-04T12:55:26Z INFO  byond_browser_data_egress_server] server initialized
+[2026-01-04T12:59:22Z INFO  byond_browser_data_egress_server] server initialized
+[2026-01-04T13:00:00Z WARN  byond_browser_data_egress_server] invalid client window id message: Close(Some(CloseFrame { code: Away, reason: Utf8Bytes(b"") }))
+[2026-01-04T13:00:53Z WARN  byond_browser_data_egress_server] invalid client window id message: Close(Some(CloseFrame { code: Away, reason: Utf8Bytes(b"") }))
+[2026-01-04T13:00:53Z INFO  byond_browser_data_egress_server] accepting debug peer: 127.0.0.1
+[2026-01-04T13:03:19Z INFO  byond_browser_data_egress_server] server initialized
+[2026-01-04T13:03:30Z INFO  byond_browser_data_egress_server] server shutdown
+[2026-01-04T13:03:35Z INFO  byond_browser_data_egress_server] server initialized
+[2026-01-04T13:03:42Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:05:25Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:06:49Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:07:03Z INFO  byond_browser_data_egress_server] server shutdown
+[2026-01-04T13:07:06Z INFO  byond_browser_data_egress_server] server initialized
+[2026-01-04T13:07:08Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:09:36Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:31:05Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:31:21Z INFO  byond_browser_data_egress_server] server shutdown
+[2026-01-04T13:31:24Z INFO  byond_browser_data_egress_server] server initialized
+[2026-01-04T13:31:29Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:33:59Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:34:06Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0
+[2026-01-04T13:35:13Z INFO  byond_browser_data_egress_server] accepted peer: 127.0.0.1 0

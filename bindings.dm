@@ -11,11 +11,23 @@
 
 #define BYOND_BROWSER_DATA_EGRESS_SERVER (__byond_browser_data_egress_server || __detect_byond_browser_data_egress_server())
 
-/proc/bbdes_init(bind_addr)
-	var/static/loaded = load_ext(BYOND_BROWSER_DATA_EGRESS_SERVER, "byond:bbdes_init_ffi")
-	return call_ext(loaded)(bind_addr)
+/proc/bbdes_drop_client(client_addr, client_key)
+	var/static/loaded = load_ext(BYOND_BROWSER_DATA_EGRESS_SERVER, "byond:bbdes_drop_client_ffi")
+	return call_ext(loaded)(client_addr, client_key)
 
 /proc/bbdes_shutdown()
 	var/static/loaded = load_ext(BYOND_BROWSER_DATA_EGRESS_SERVER, "byond:bbdes_shutdown_ffi")
 	return call_ext(loaded)()
+
+/proc/bbdes_init(bind_addr, log_override)
+	var/static/loaded = load_ext(BYOND_BROWSER_DATA_EGRESS_SERVER, "byond:bbdes_init_ffi")
+	return call_ext(loaded)(bind_addr, log_override)
+
+/proc/bbdes_random_client_key(key_length)
+	var/static/loaded = load_ext(BYOND_BROWSER_DATA_EGRESS_SERVER, "byond:bbdes_random_client_key_ffi")
+	return call_ext(loaded)(key_length)
+
+/proc/bbdes_push_window_data(client_addr, client_key, window_id, window_data)
+	var/static/loaded = load_ext(BYOND_BROWSER_DATA_EGRESS_SERVER, "byond:bbdes_push_window_data_ffi")
+	return call_ext(loaded)(client_addr, client_key, window_id, window_data)
 
